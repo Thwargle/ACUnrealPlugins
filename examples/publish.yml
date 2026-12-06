@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Thwargle/ACUnrealPlugins
-          ref: v1.1
+          ref: 7272ab86d5d534c940cd5dfa34af601491622e17 # Supports 512 KiB main.lua files
           path: catalog-tools
           persist-credentials: false
       - name: Build release asset
