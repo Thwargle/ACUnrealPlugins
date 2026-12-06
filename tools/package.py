@@ -33,7 +33,7 @@ def file_limit(key, official_id=None):
     if key in OFFICIAL_DATA.get(official_id, ()):
         return 8 * 1024 * 1024 if key == "catalog.json" else 2 * 1024 * 1024
     if key == "main.lua":
-        return 256 * 1024
+        return 512 * 1024
     if key in ("plugin.json", "default.json"):
         return 2 * 1024 * 1024
     directory, _, name = key.partition("/")
