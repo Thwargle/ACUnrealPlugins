@@ -1,6 +1,6 @@
 <plugin id="autoquest" repo="Thwargle/ACE">
   <name>Auto Quest</name>
   <developer>Thwargle</developer>
-  <description>Preview for v189 and later. Search quests, check timers, choose rewards and have UCM travel, fight, collect items and turn them in. Install and enable the official UCM 0.7.6 or later. A run can consume items and portal gems.</description>
+  <description>Requires client v190 or later and official UCM 0.7.6 or later. Update the client first, then enable both plugins. Search quests, check timers and choose rewards. Plugin updates include quest plans and route fixes. Runs can consume items and portal gems.</description>
   <logo>autoquest.png</logo>
 </plugin>
