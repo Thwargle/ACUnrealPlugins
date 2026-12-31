@@ -9,7 +9,7 @@ ID = re.compile(r"[a-z][a-z0-9_-]{0,63}")
 ASSET = re.compile(r"[A-Za-z0-9_-][A-Za-z0-9_. -]{0,90}\.(png|wav)", re.I)
 RESERVED = re.compile(r"(con|prn|aux|nul|com[0-9]|lpt[0-9])(?:\.|$)", re.I)
 LIMIT = 16 * 1024 * 1024
-NATIVE = {"actiondeck", "autocraft", "huntledger", "looteditor", "supplyledger", "ucmmicro", "waypoint"}
+NATIVE = {"actiondeck", "autocraft", "autoquest", "huntledger", "looteditor", "supplyledger", "ucmmicro", "waypoint"}
 OFFICIAL_DATA = {
     "autocraft": ("catalog.json", "LICENSE", "NOTICE.txt"),
     "ucm": ("monster-elements.json",),
