@@ -1,6 +1,6 @@
 <plugin id="ucm" repo="Thwargle/ACE">
   <name>Unattended Combat Manager</name>
   <developer>Thwargle</developer>
-  <description>Automate combat, recovery, buffs, crafting, fellowship, routes and looting.</description>
+  <description>Automate combat, recovery, buffs, crafting, fellowship, routes and looting. Use client v193 and Auto Quest 0.2.4 or later for improved combat and looting when enemies block a corpse.</description>
   <logo>ucm.png</logo>
 </plugin>

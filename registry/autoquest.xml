@@ -1,6 +1,6 @@
 <plugin id="autoquest" repo="Thwargle/ACE">
   <name>Auto Quest</name>
   <developer>Thwargle</developer>
-  <description>Search quests, check timers and choose rewards. Update to v192 for All Facility Hub Quests in Order and expanded outdoor search areas. Enable official UCM 0.7.7 or later. Runs can consume items and portal gems.</description>
+  <description>Resume unfinished Facility Hub runs and check prior Warden rewards with client v193 and UCM 0.7.8 or later. Includes all 22 assignments and outdoor hunts. Runs can consume items and portal gems.</description>
   <logo>autoquest.png</logo>
 </plugin>
