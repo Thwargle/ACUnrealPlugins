@@ -1,6 +1,6 @@
 <plugin id="autoquest" repo="Thwargle/ACE">
   <name>Auto Quest</name>
   <developer>Thwargle</developer>
-  <description>For all 22 Facility Hub assignments, update to client v191 and official UCM 0.7.7 or later. Enable both plugins. Search quests, check timers and choose rewards. Runs can consume items and portal gems.</description>
+  <description>Search quests, check timers and choose rewards. Hunt Aun Ralirea across the plateau. For the 22 individual Facility Hub assignments, use v191 or later. Enable official UCM 0.7.7 or later. Runs can consume items and portal gems.</description>
   <logo>autoquest.png</logo>
 </plugin>
